@@ -20,6 +20,7 @@ com\gestionpaiements\app\util\ConnexionBD.class
 com\gestionpaiements\app\dao\ConfigurationRepository.class
 com\gestionpaiements\app\controller\PaiementPdfController.class
 com\gestionpaiements\app\service\LotService.class
+com\gestionpaiements\app\service\UtilisateurService.class
 com\gestionpaiements\app\Main.class
 com\gestionpaiements\app\service\ExcelService$1.class
 com\gestionpaiements\app\model\Professeur.class
