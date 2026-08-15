@@ -78,14 +78,14 @@ public class PdfService {
                 }
                 if (logoImg != null) {
                     logoImg.setWidth(60);
-                    Cell logoCell = new Cell().add(logoImg).setBorder(com.itextpdf.layout.border.Border.NO_BORDER);
+                    Cell logoCell = new Cell().add(logoImg).setBorder(com.itextpdf.layout.borders.Border.NO_BORDER);
                     headerTable.addCell(logoCell);
                 } else {
-                    headerTable.addCell(new Cell().setBorder(com.itextpdf.layout.border.Border.NO_BORDER)); // empty
+                    headerTable.addCell(new Cell().setBorder(com.itextpdf.layout.borders.Border.NO_BORDER)); // empty
                 }
             } catch (IOException e) {
                 log.warn("Impossible de charger le logo", e);
-                headerTable.addCell(new Cell().setBorder(com.itextpdf.layout.border.Border.NO_BORDER));
+                headerTable.addCell(new Cell().setBorder(com.itextpdf.layout.borders.Border.NO_BORDER));
             }
             // Text header
             Cell textCell = new Cell();
@@ -107,7 +107,7 @@ public class PdfService {
                         .setTextAlignment(TextAlignment.CENTER);
                 textCell.add(direction);
             }
-            textCell.setBorder(com.itextpdf.layout.border.Border.NO_BORDER);
+            textCell.setBorder(com.itextpdf.layout.borders.Border.NO_BORDER);
             headerTable.addCell(textCell);
             doc.add(headerTable);
 
@@ -224,11 +224,11 @@ public class PdfService {
             Cell left = new Cell()
                     .add(new Paragraph("Fait à " + ville + ", le _____________"))
                     .add(new Paragraph("Le Responsable"))
-                    .setBorder(com.itextpdf.layout.border.Border.NO_BORDER);
+                    .setBorder(com.itextpdf.layout.borders.Border.NO_BORDER);
             Cell right = new Cell()
                     .add(new Paragraph("Fait à " + ville + ", le _____________"))
                     .add(new Paragraph("L'Intéressé"))
-                    .setBorder(com.itextpdf.layout.border.Border.NO_BORDER);
+                    .setBorder(com.itextpdf.layout.borders.Border.NO_BORDER);
             signatureTable.addCell(left);
             signatureTable.addCell(right);
             doc.add(signatureTable);

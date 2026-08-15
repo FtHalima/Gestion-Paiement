@@ -46,7 +46,7 @@ public class NumberToFrenchWords {
         int dizaines = n / 10;
         int unités = n % 10;
         StringBuilder sb = new StringBuilder();
-        switch (dizaines[dizaines]) {
+        switch (DIZAINES[dizaines]) {
             case "vingt":
                 sb.append("vingt");
                 if (unités == 1) {
@@ -218,11 +218,4 @@ public class NumberToFrenchWords {
     }
 
     // Simple test (can be removed)
-    public static void main(String[] args) {
-        System.out.println(convertirMontantEnLettres(1250.50));
-        System.out.println(convertirMontantEnLettres(0.99));
-        System.out.println(convertirMontantEnLettres(1.00));
-        System.out.println(convertirMontantEnLettres(1000));
-        System.out.println(convertirMontantEnLettres(2_500_000));
-    }
 }

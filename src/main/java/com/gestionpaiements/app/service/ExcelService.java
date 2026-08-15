@@ -50,10 +50,10 @@ public class ExcelService {
     public byte[] exporterLot(Long idLot) {
         Lot lot = lotRepository.findById(idLot)
                 .orElseThrow(() -> new IllegalArgumentException("Lot introuvable avec id: " + idLot));
-        List<Paiement> paiements = paiementRepository.findByLot_Id(lot.getId());
+        List<Paiement> paiements = paiementRepository.findByLot_IdLot(lot.getIdLot());
 
         try (Workbook wb = new XSSFWorkbook(); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
-            Sheet sheet = wb.createSheet("Paiements_Lot_" + lot.getId());
+            Sheet sheet = wb.createSheet("Paiements_Lot_" + lot.getIdLot());
             int rowIdx = 0;
 
             // Header
@@ -68,7 +68,7 @@ public class ExcelService {
             };
             for (int i = 0; i < headers.length; i++) {
                 Cell cell = header.createCell(i);
-                cell.setCellValue(headers[i];
+                cell.setCellValue(headers[i]);
                 CellStyle style = wb.createCellStyle();
                 Font font = wb.createFont();
                 font.setBold(true);

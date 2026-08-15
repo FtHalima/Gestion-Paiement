@@ -23,7 +23,11 @@ public class ConnexionBD {
             Properties prop = new Properties();
             if (input == null) {
                 System.err.println("Unable to find config.properties");
-                return;
+            } else {
+                prop.load(input);
+                url = prop.getProperty("db.url");
+                user = prop.getProperty("db.user");
+                password = prop.getProperty("db.password");
             }
             prop.load(input);
             url = prop.getProperty("db.url");

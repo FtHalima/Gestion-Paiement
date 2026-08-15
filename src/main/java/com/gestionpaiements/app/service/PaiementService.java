@@ -40,7 +40,7 @@ public class PaiementService {
 
     @Transactional(readOnly = true)
     public java.util.List<Paiement> listerParLot(Long idLot) {
-        return paiementRepository.findByLot_Id(idLot);
+        return paiementRepository.findByLot_IdLot(idLot);
     }
 
     @Transactional(readOnly = true)

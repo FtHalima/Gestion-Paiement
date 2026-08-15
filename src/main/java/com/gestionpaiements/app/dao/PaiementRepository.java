@@ -11,8 +11,8 @@ import java.util.List;
 @Repository
 public interface PaiementRepository extends JpaRepository<Paiement, Long> {
 
-    // Find payments by lot id
-    List<Paiement> findByLot_Id(Long lotId);
+    // Find payments by lot id (property name is idLot in Lot)
+    List<Paiement> findByLot_IdLot(Long lotId);
 
     // Find all payments ordered by datePaiement descending (for export)
     @Query("SELECT p FROM Paiement p ORDER BY p.datePaiement DESC")
