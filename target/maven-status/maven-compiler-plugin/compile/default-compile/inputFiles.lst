@@ -1,5 +1,6 @@
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\dao\ProfesseurRepository.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\dao\ConfigurationRepository.java
+C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\controller\ListeLotsController.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\Launcher.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\controller\PaiementPdfController.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\model\Lot.java
@@ -9,6 +10,7 @@ C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\a
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\service\PdfService.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\service\ProfesseurService.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\MainApp.java
+C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\controller\MainViewController.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\service\ExcelService.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\controller\LoginController.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\dao\UtilisateurRepository.java

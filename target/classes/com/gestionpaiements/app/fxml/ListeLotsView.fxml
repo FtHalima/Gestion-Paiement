@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.gestionpaiements.app.controller.ListeLotsController">
+    <top>
+        <Button text="Nouveau lot" onAction="#handleNouveauLot" BorderPane.alignment="CENTER"/>
+    </top>
+    <center>
+        <TableView fx:id="lotsTable">
+            <columns>
+                <TableColumn text="ID">
+                    <cellValueFactory>
+                        <PropertyValueFactory property="idLot"/>
+                    </cellValueFactory>
+                </TableColumn>
+                <TableColumn text="Nom">
+                    <cellValueFactory>
+                        <PropertyValueFactory property="nomLot"/>
+                    </cellValueFactory>
+                </TableColumn>
+                <!-- add more columns as needed -->
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
