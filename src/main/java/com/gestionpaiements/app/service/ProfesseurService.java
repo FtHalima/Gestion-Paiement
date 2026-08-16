@@ -5,8 +5,12 @@ import com.gestionpaiements.app.model.Professeur;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.List;
 import java.util.Optional;
 
+/**
+ * Service for managing professors.
+ */
 @Service
 public class ProfesseurService {
 
@@ -35,5 +39,10 @@ public class ProfesseurService {
         }
         // nouveau professeur
         return professeurRepository.save(p);
+    }
+
+    @Transactional(readOnly = true)
+    public List<Professeur> listerTous() {
+        return professeurRepository.findAll();
     }
 }

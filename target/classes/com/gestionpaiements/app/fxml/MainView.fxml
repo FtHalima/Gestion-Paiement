@@ -8,7 +8,8 @@
 <?import javafx.scene.layout.VBox?>
 
 <BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.gestionpaiements.app.controller.MainViewController">
+            fx:controller="com.gestionpaiements.app.controller.MainViewController"
+            fx:id="rootLayout">
     <left>
         <VBox spacing="10">
             <padding>

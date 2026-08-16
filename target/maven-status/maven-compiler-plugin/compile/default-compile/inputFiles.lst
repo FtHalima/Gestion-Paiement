@@ -20,10 +20,13 @@ C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\a
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\util\ConnexionBD.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\Main.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\service\BaseService.java
+C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\controller\DetailLotController.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\model\BaseEntity.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\service\PaiementService.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\model\Professeur.java
+C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\controller\FormulairePaiementController.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\model\ConfigurationApp.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\service\LotService.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\dao\LotRepository.java
 C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\util\NumberToFrenchWords.java
+C:\Users\PC\gest-paiement\gestion-paiements\src\main\java\com\gestionpaiements\app\util\SessionUtilisateur.java

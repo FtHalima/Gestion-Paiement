@@ -2,6 +2,7 @@ package com.gestionpaiements.app.controller;
 
 import com.gestionpaiements.app.model.Utilisateur;
 import com.gestionpaiements.app.service.UtilisateurService;
+import com.gestionpaiements.app.util.SessionUtilisateur;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -26,12 +27,15 @@ public class LoginController {
 
     private final UtilisateurService utilisateurService;
     private final ConfigurableApplicationContext applicationContext;
+    private final SessionUtilisateur sessionUtilisateur;
 
     @Autowired
     public LoginController(UtilisateurService utilisateurService,
-                           ConfigurableApplicationContext applicationContext) {
+                           ConfigurableApplicationContext applicationContext,
+                           SessionUtilisateur sessionUtilisateur) {
         this.utilisateurService = utilisateurService;
         this.applicationContext = applicationContext;
+        this.sessionUtilisateur = sessionUtilisateur;
     }
 
     @FXML
@@ -49,6 +53,9 @@ public class LoginController {
         String password = passwordField.getText();
         Utilisateur utilisateur = utilisateurService.authentifier(login, password);
         if (utilisateur != null) {
+            // Store connected user in session
+            sessionUtilisateur.setUtilisateurConnecte(utilisateur);
+
             // Close login window
             Stage stage = (Stage) loginButton.getScene().getWindow();
             stage.close();

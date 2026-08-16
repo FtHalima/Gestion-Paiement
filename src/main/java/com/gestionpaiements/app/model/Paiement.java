@@ -91,4 +91,23 @@ public class Paiement {
 
     @Column(name = "datePaiement")
     private LocalDate datePaiement;
+
+    /**
+     * Returns the professor's full name (nom + prenom) for display.
+     */
+    public String getProfesseurNom() {
+        if (professeur == null) {
+            return "";
+        }
+        String nom = professeur.getNom();
+        String prenom = professeur.getPrenom();
+        return (nom != null ? nom : "") + " " + (prenom != null ? prenom : "");
+    }
+
+    /**
+     * Returns the libellé of the payment type for display.
+     */
+    public String getTypePaiementLibelle() {
+        return typePaiement != null ? typePaiement.getLibelle() : "";
+    }
 }

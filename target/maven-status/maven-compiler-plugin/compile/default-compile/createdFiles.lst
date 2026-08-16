@@ -1,14 +1,18 @@
 com\gestionpaiements\app\model\BaseEntity.class
 com\gestionpaiements\app\service\PaiementService.class
+com\gestionpaiements\app\controller\FormulairePaiementController$2.class
 com\gestionpaiements\app\controller\LoginController.class
 com\gestionpaiements\app\dao\ProfesseurRepository.class
 com\gestionpaiements\app\model\ConfigurationApp.class
 com\gestionpaiements\app\model\Lot.class
+com\gestionpaiements\app\controller\FormulairePaiementController.class
 com\gestionpaiements\app\service\PdfService.class
 com\gestionpaiements\app\model\Paiement$TypePaiement.class
 com\gestionpaiements\app\util\AppUtils.class
+com\gestionpaiements\app\controller\DetailLotController.class
 com\gestionpaiements\app\MainApp$gestionpaiementsApplication.class
 com\gestionpaiements\app\service\ExcelService.class
+com\gestionpaiements\app\util\SessionUtilisateur.class
 com\gestionpaiements\app\dao\PaiementRepository.class
 com\gestionpaiements\app\controller\ListeLotsController.class
 com\gestionpaiements\app\service\BaseService.class
@@ -29,4 +33,5 @@ com\gestionpaiements\app\model\Professeur.class
 com\gestionpaiements\app\model\Paiement.class
 com\gestionpaiements\app\util\NumberToFrenchWords.class
 com\gestionpaiements\app\dao\LotRepository.class
+com\gestionpaiements\app\controller\FormulairePaiementController$1.class
 com\gestionpaiements\app\model\Utilisateur.class
